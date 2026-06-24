@@ -1,0 +1,31 @@
+body{
+    text-align: center;
+}
+
+button{
+    width: 200px;
+    padding: 10px 10px;
+    cursor: pointer;
+    background-color: hotpink;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.3em;
+    font-weight: bolder;
+}
+
+button:hover{
+    background-color: lightpink;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+}
+
+.thead{
+    font: 2.5em sans-serif;
+}
+
+.tbody{
+    font: 1.3em sans-serif;
+}
